@@ -3,14 +3,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#050505" />
+    <meta http-equiv="content-language" content="en-us" />
     
     <!-- Primary Meta Tags -->
     <title>P3 Lending | AI-Powered Peer-to-Peer Social Finance Protocol</title>
     <meta name="title" content="P3 Lending | AI-Powered Peer-to-Peer Social Finance Protocol">
     <meta name="description" content="The first DeFi lending marketplace using AI reputation scoring instead of FICO. Borrow crypto instantly based on social trust, on-chain history, and character. No credit checks required.">
-    
+    <meta name="author" content="P3 Lending Protocol" />
+
     <!-- CRITICAL POLYFILLS FOR WEB3 LIBRARIES (Ethers, SIWE) -->
     <script>
       // 1. Global Polyfill
@@ -60,20 +62,24 @@
     <!-- Open Graph / Facebook / LinkedIn -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://p3lending.space/">
+    <meta property="og:site_name" content="P3 Lending Protocol">
     <meta property="og:title" content="P3 Lending | Credit based on Character, not History">
     <meta property="og:description" content="Stop relying on banks. P3 uses AI to analyze your on-chain history and social reputation to unlock instant liquidity. Join the social underwriting revolution.">
-    <meta property="og:image" content="https://p3lending.space/og-image.png">
+    <meta property="og:image" content="https://p3lending.space/logo.svg">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://p3lending.space/">
     <meta property="twitter:title" content="P3 Lending | The Future of Social Finance">
     <meta property="twitter:description" content="Borrow and lend crypto based on reputation. AI-driven risk analysis. 0% Interest Microloans available.">
-    <meta property="twitter:image" content="https://p3lending.space/og-image.png">
+    <meta property="twitter:image" content="https://p3lending.space/logo.svg">
 
     <!-- AI & Bot Directives -->
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="msvalidate.01" content="REPLACE_WITH_BING_VERIFICATION_CODE">
+    <meta name="google-site-verification" content="REPLACE_WITH_GOOGLE_VERIFICATION_CODE">
     
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-R27DN6F1MS"></script>
@@ -89,33 +95,49 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "FinancialProduct",
-      "name": "P3 Lending Protocol",
-      "alternateName": "P3 Securities",
-      "url": "https://p3lending.space",
-      "logo": "https://p3lending.space/logo.svg",
-      "description": "A decentralized peer-to-peer lending platform that uses Artificial Intelligence to calculate reputation scores for undercollateralized loans.",
-      "brand": {
-        "@type": "Brand",
-        "name": "P3 DAO"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "0% Interest Microloans for Credit Building"
-      },
-      "featureList": [
-        "AI Reputation Scoring",
-        "Social Underwriting",
-        "Smart Contract Escrow",
-        "Instant Liquidity",
-        "No FICO Score Required"
-      ],
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "DeFi Users, Unbanked, Crypto Natives"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://p3lending.space/#organization",
+          "name": "P3 Lending Protocol",
+          "url": "https://p3lending.space/",
+          "logo": "https://p3lending.space/logo.svg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://p3lending.space/#website",
+          "url": "https://p3lending.space/",
+          "name": "P3 Lending Protocol",
+          "publisher": {
+            "@id": "https://p3lending.space/#organization"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "FinancialProduct",
+          "name": "P3 Lending Protocol",
+          "alternateName": "P3 Securities",
+          "url": "https://p3lending.space/",
+          "description": "A decentralized peer-to-peer lending platform that uses artificial intelligence to calculate reputation scores for undercollateralized loans.",
+          "brand": {
+            "@type": "Brand",
+            "name": "P3 DAO"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "0% interest microloans for credit building"
+          },
+          "featureList": [
+            "AI reputation scoring",
+            "Social underwriting",
+            "Smart contract escrow",
+            "Instant liquidity",
+            "No FICO score required"
+          ]
+        }
+      ]
     }
     </script>
 
@@ -123,6 +145,7 @@
     <link rel="manifest" href="/manifest.json" />
     <link rel="apple-touch-icon" href="/logo.svg" />
     <link rel="canonical" href="https://p3lending.space/" />
+    <link rel="alternate" hreflang="en-us" href="https://p3lending.space/" />
     
     <script src="https://cdn.tailwindcss.com"></script>
     <style>

@@ -11,3 +11,8 @@
   from = "/*"
   to = "/index.html"
   status = 200
+
+[[plugins]]
+package = "./netlify/plugins/indexnow"
+  [plugins.inputs]
+  urls = ["https://p3lending.space/"]

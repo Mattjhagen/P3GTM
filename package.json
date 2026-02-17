@@ -20,7 +20,9 @@
     "lint": "npm run typecheck",
     "typecheck": "tsc --noEmit",
     "format": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md,css,html}\"",
-    "ci": "npm run lint && npm run test && npm --prefix server run test && npm run test:contracts && npm run e2e"
+    "ci": "npm run lint && npm run test && npm --prefix server run test && npm run test:contracts && npm run e2e",
+    "seo:indexnow": "node scripts/indexnow-submit.mjs",
+    "seo:google-ping": "node scripts/ping-google.mjs"
   },
   "dependencies": {
     "@coinbase/wallet-sdk": "^3.7.2",

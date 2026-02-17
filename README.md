@@ -58,6 +58,20 @@ Notes:
 - Frontend env validation now requires `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`.
 - Backend env validation now requires `SUPABASE_URL`, `SUPABASE_ANON_KEY`, and `SUPABASE_SERVICE_ROLE_KEY`.
 
+## 🔎 Bing SEO
+
+For Bing-specific setup, see:
+
+- `docs/BING_WEBMASTER_SETUP.md`
+- `docs/GOOGLE_SEARCH_SETUP.md`
+
+This includes:
+- Bing Webmaster verification via XML or meta tag
+- Sitemap submission
+- IndexNow URL submission workflow (`npm run seo:indexnow`)
+- Automatic IndexNow submission on Netlify via `netlify/plugins/indexnow`.
+ - Google Search Console verification/ping docs plus `npm run seo:google-ping`
+
 ---
 
 ## 🔐 Google OAuth Setup (Required for Login)
